@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exhibitors Directory | XpoSetu</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/polish.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-xl">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><img src="images/logo.png" alt="XpoSetu"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Exhibitions &amp; Events</a>
+            <ul class="dropdown-menu"><li><a class="dropdown-item" href="exhibitions.html">All Exhibitions &amp; Events</a></li><li><a class="dropdown-item" href="trade-fairs.html">Exhibitions &amp; Trade Fairs</a></li><li><a class="dropdown-item" href="conferences.html">Conferences &amp; Summits</a></li><li><a class="dropdown-item" href="workshops.html">Workshops &amp; Training</a></li><li><a class="dropdown-item" href="seminars.html">Seminars &amp; Webinars</a></li><li><a class="dropdown-item" href="networking.html">Networking Events</a></li><li><a class="dropdown-item" href="awards.html">Awards &amp; Recognitions</a></li><li><a class="dropdown-item" href="cultural.html">Cultural &amp; Special Events</a></li></ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Industries</a>
+            <ul class="dropdown-menu"><li><a class="dropdown-item" href="industries.html">All Industries</a></li><li><a class="dropdown-item" href="manufacturing.html">Manufacturing</a></li><li><a class="dropdown-item" href="technology.html">Technology</a></li><li><a class="dropdown-item" href="healthcare.html">Healthcare</a></li><li><a class="dropdown-item" href="construction.html">Construction</a></li><li><a class="dropdown-item" href="food-beverage.html">Food &amp; Beverage</a></li><li><a class="dropdown-item" href="automotive.html">Automotive</a></li><li><a class="dropdown-item" href="retail.html">Retail &amp; Consumer</a></li><li><a class="dropdown-item" href="renewable-energy.html">Renewable Energy</a></li></ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Exhibitors</a>
+            <ul class="dropdown-menu"><li><a class="dropdown-item active" href="exhibitors.html">Exhibitors Directory</a></li><li><a class="dropdown-item" href="list-company.html">List Your Company</a></li><li><a class="dropdown-item" href="exhibitor-benefits.html">Exhibitor Benefits</a></li><li><a class="dropdown-item" href="success-stories.html">Success Stories</a></li></ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">For Visitors</a>
+            <ul class="dropdown-menu"><li><a class="dropdown-item" href="visitors.html">Visitor Home</a></li><li><a class="dropdown-item" href="find-events.html">Find Events</a></li><li><a class="dropdown-item" href="register-attend.html">Register &amp; Attend</a></li><li><a class="dropdown-item" href="plan-visit.html">Plan Your Visit</a></li><li><a class="dropdown-item" href="venues.html">Venues</a></li></ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">For Organisers</a>
+            <ul class="dropdown-menu"><li><a class="dropdown-item" href="organisers.html">Organiser Home</a></li><li><a class="dropdown-item" href="list-event.html">List Your Event</a></li><li><a class="dropdown-item" href="event-promotion.html">Event Promotion</a></li><li><a class="dropdown-item" href="organiser-support.html">Organiser Support</a></li></ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Resources</a>
+            <ul class="dropdown-menu"><li><a class="dropdown-item" href="resources.html">All Resources</a></li><li><a class="dropdown-item" href="blogs.html">Blogs &amp; Insights</a></li><li><a class="dropdown-item" href="industry-reports.html">Industry Reports</a></li><li><a class="dropdown-item" href="event-guides.html">Event Guides</a></li></ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">About Us</a>
+            <ul class="dropdown-menu"><li><a class="dropdown-item" href="about.html">About XPOसेतु</a></li><li><a class="dropdown-item" href="our-story.html">Our Story</a></li><li><a class="dropdown-item" href="team.html">Meet the Team</a></li><li><a class="dropdown-item" href="contact.html">Contact Us</a></li></ul>
+          </li>
+          </ul>
+          <div class="header-actions">
+            <button type="button" class="icon-btn" id="headerSearch" aria-label="Search"><i class="bi bi-search"></i></button>
+            <a href="login.html" class="btn btn-login">Log In</a>
+            <a href="signup.html" class="btn btn-navy">Create Account</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="listing">
+    <section class="exh-hero">
+      <div class="hero page-hero">
+        <div class="hero-text">
+          <h1>Exhibitors <em>Directory</em></h1>
+          <p class="lead-text">Discover and connect with leading exhibitors, manufacturers, suppliers and solution providers across industries.</p>
+          <ul class="hero-points">
+            <li><i class="bi bi-check-circle"></i> Explore Exhibitors</li>
+            <li><i class="bi bi-check-circle"></i> View Products &amp; Solutions</li>
+            <li><i class="bi bi-check-circle"></i> Schedule Meetings</li>
+          </ul>
+        </div>
+        <div class="hero-image"><img src="https://images.unsplash.com/photo-1775314054195-85f31de0c944?auto=format&amp;fit=crop&amp;w=1200&amp;h=600&amp;q=70" data-fallback="images/exh-hero.svg" onerror="this.onerror=null;this.src=this.dataset.fallback" alt="Exhibitors hall"></div>
+      </div>
+      <div class="container">
+        <form id="searchForm" class="hero-search wide-search">
+          <label class="field search-field"><i class="bi bi-search"></i>
+            <input type="search" id="keyword" placeholder="Search exhibitors by company name, product, industry or keyword" aria-label="Search exhibitors">
+          </label>
+          <label class="field"><i class="bi bi-geo-alt"></i>
+            <select id="city" aria-label="Location"><option value="">Select Location</option><option value="New Delhi">New Delhi</option><option value="Greater Noida">Greater Noida</option><option value="Bengaluru">Bengaluru</option><option value="Mumbai">Mumbai</option><option value="Hyderabad">Hyderabad</option></select>
+          </label>
+          <label class="field"><i class="bi bi-calendar-check"></i>
+            <select id="event" aria-label="Event"><option value="">Select Event</option><option value="manufacturing">India Manufacturing Expo 2027</option><option value="tech">TechIndia Expo 2027</option><option value="health">India Health Expo 2027</option><option value="energy">Renewable Energy Expo 2027</option><option value="auto">AutoTech India Expo 2027</option></select>
+          </label>
+          <button type="submit" class="btn btn-blue">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <div class="container pb-4">
+      <section class="stats exh-stats">
+        <div class="row g-3">
+          <div class="col-6 col-md-4 col-lg stat"><i class="bi bi-shop"></i><div><strong>2,500+</strong><span>Registered Exhibitors</span></div></div>
+          <div class="col-6 col-md-4 col-lg stat"><i class="bi bi-people"></i><div><strong>25+</strong><span>Industries</span></div></div>
+          <div class="col-6 col-md-4 col-lg stat"><i class="bi bi-geo-alt"></i><div><strong>100+</strong><span>Cities</span></div></div>
+          <div class="col-6 col-md-4 col-lg stat"><i class="bi bi-calendar-check"></i><div><strong>10,000+</strong><span>Events &amp; Exhibitions</span></div></div>
+          <div class="col-6 col-md-4 col-lg stat"><i class="bi bi-star"></i><div><strong>4.8/5</strong><span>Average Exhibitor Rating</span></div></div>
+        </div>
+      </section>
+
+      <div class="row g-3 mt-1">
+        <aside class="col-lg-3 col-xl-2">
+          <button class="btn btn-blue w-100 d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#filterPanel"><i class="bi bi-sliders"></i> Filters</button>
+          <form id="filterPanel" class="collapse d-lg-block filter-panel">
+            <div class="filter-title"><h2><i class="bi bi-sliders"></i> Filter Exhibitors</h2></div>
+            <div class="filter-group">
+              <button type="button" class="filter-head plain" data-bs-toggle="collapse" data-bs-target="#fInd" aria-expanded="true"><span>Industry</span><i class="bi bi-chevron-up"></i></button>
+              <div class="collapse show" id="fInd"><div class="filter-body"><label class="check"><input type="checkbox" name="industry" value="Manufacturing"> <span>Manufacturing</span></label><label class="check"><input type="checkbox" name="industry" value="Technology"> <span>Technology</span></label><label class="check"><input type="checkbox" name="industry" value="Healthcare"> <span>Healthcare</span></label><label class="check"><input type="checkbox" name="industry" value="Automotive"> <span>Automotive</span></label><label class="check"><input type="checkbox" name="industry" value="Food &amp; Beverage"> <span>Food &amp; Beverage</span></label><div class="more d-none"><label class="check"><input type="checkbox" name="industry" value="Construction"> <span>Construction</span></label><label class="check"><input type="checkbox" name="industry" value="Retail"> <span>Retail</span></label><label class="check"><input type="checkbox" name="industry" value="Renewable Energy"> <span>Renewable Energy</span></label></div><button type="button" class="show-more" data-label="More Industries">+ More Industries</button></div></div>
+            </div>
+            <div class="filter-group">
+              <button type="button" class="filter-head plain" data-bs-toggle="collapse" data-bs-target="#fEvent" aria-expanded="true"><span>Event</span><i class="bi bi-chevron-up"></i></button>
+              <div class="collapse show" id="fEvent"><div class="filter-body"><label class="check"><input type="checkbox" name="event" value="manufacturing"> <span>India Manufacturing Expo 2027</span></label><label class="check"><input type="checkbox" name="event" value="tech"> <span>TechIndia Expo 2027</span></label><label class="check"><input type="checkbox" name="event" value="health"> <span>India Health Expo 2027</span></label><label class="check"><input type="checkbox" name="event" value="energy"> <span>Renewable Energy Expo 2027</span></label><div class="more d-none"><label class="check"><input type="checkbox" name="event" value="auto"> <span>AutoTech India Expo 2027</span></label><label class="check"><input type="checkbox" name="event" value="build"> <span>BuildIndia Expo 2027</span></label></div><button type="button" class="show-more" data-label="More Events">+ More Events</button></div></div>
+            </div>
+            <div class="filter-group">
+              <button type="button" class="filter-head plain collapsed" data-bs-toggle="collapse" data-bs-target="#fLoc" aria-expanded="false"><span>Location</span><i class="bi bi-chevron-down"></i></button>
+              <div class="collapse" id="fLoc"><div class="filter-body"><label class="check"><input type="checkbox" name="location" value="New Delhi"> <span>New Delhi</span></label><label class="check"><input type="checkbox" name="location" value="Greater Noida"> <span>Greater Noida</span></label><label class="check"><input type="checkbox" name="location" value="Bengaluru"> <span>Bengaluru</span></label><label class="check"><input type="checkbox" name="location" value="Mumbai"> <span>Mumbai</span></label><label class="check"><input type="checkbox" name="location" value="Hyderabad"> <span>Hyderabad</span></label></div></div>
+            </div>
+            <button type="reset" class="show-more" id="clearAll">Clear All</button>
+          </form>
+        </aside>
+
+        <section class="col-lg-9 col-xl-10">
+          <div class="list-head">
+            <h2 id="count">Featured Exhibitors</h2>
+            <div class="list-tools">
+              <select id="sort" class="form-select form-select-sm" aria-label="Sort by"><option value="relevance">Sort by: Relevance</option><option value="az">Sort by: Name A-Z</option><option value="za">Sort by: Name Z-A</option></select>
+              <button type="button" class="view-btn wide active" data-view="grid"><i class="bi bi-grid"></i> Grid</button>
+              <button type="button" class="view-btn wide" data-view="list"><i class="bi bi-list-ul"></i> List</button>
+            </div>
+          </div>
+          <p class="t-note">Sample listing: company details demo ke liye hain.</p>
+          <div class="row g-3" id="exGrid">
+            <div class="col-md-6 col-xl-4 ex-col" data-name="Siemens India Pvt. Ltd." data-industry="Manufacturing" data-event="manufacturing|tech" data-city="Bengaluru|Greater Noida" data-order="0">
+              <article class="ex-card">
+                <div class="ex-top">
+                  <!-- Official logo milne par span ki jagah: <img src="images/logo-siemens.png" alt="Siemens India Pvt. Ltd."> -->
+                  <div class="ex-logo"><span>Siemens</span></div>
+                  <div class="ex-info">
+                    <h3>Siemens India Pvt. Ltd.</h3>
+                    <p>Manufacturing, Industrial Automation</p>
+                    <p><i class="bi bi-calendar3"></i> Booth: H4 - B101</p>
+                  </div>
+                  <div class="ex-thumb">
+                    <img src="https://images.unsplash.com/photo-1652211955967-99c892925469?auto=format&amp;fit=crop&amp;w=1200&amp;h=600&amp;q=70" data-fallback="images/exh-siemens.svg" onerror="this.onerror=null;this.src=this.dataset.fallback" alt="">
+                    <button type="button" class="fav" aria-label="Save exhibitor" aria-pressed="false"><i class="bi bi-heart"></i></button>
+                  </div>
+                </div>
+                <div class="tags"><span>Automation</span><span>Digital Manufacturing</span><span>Industry 4.0</span></div>
+                <a href="contact.html?topic=Exhibitor&amp;company=Siemens+India+Pvt.+Ltd." class="btn btn-blue">Connect <i class="bi bi-arrow-right"></i></a>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-4 ex-col" data-name="Bosch Limited" data-industry="Automotive" data-event="auto" data-city="Bengaluru" data-order="1">
+              <article class="ex-card">
+                <div class="ex-top">
+                  <!-- Official logo milne par span ki jagah: <img src="images/logo-bosch.png" alt="Bosch Limited"> -->
+                  <div class="ex-logo"><span>Bosch</span></div>
+                  <div class="ex-info">
+                    <h3>Bosch Limited</h3>
+                    <p>Automotive, Mobility Solutions</p>
+                    <p><i class="bi bi-calendar3"></i> Booth: H3 - A205</p>
+                  </div>
+                  <div class="ex-thumb">
+                    <img src="https://images.unsplash.com/photo-1783739486848-e19870bf782b?auto=format&amp;fit=crop&amp;w=1200&amp;h=600&amp;q=70" data-fallback="images/exh-bosch.svg" onerror="this.onerror=null;this.src=this.dataset.fallback" alt="">
+                    <button type="button" class="fav" aria-label="Save exhibitor" aria-pressed="false"><i class="bi bi-heart"></i></button>
+                  </div>
+                </div>
+                <div class="tags"><span>Auto Components</span><span>EV Solutions</span><span>Mobility</span></div>
+                <a href="contact.html?topic=Exhibitor&amp;company=Bosch+Limited" class="btn btn-blue">Connect <i class="bi bi-arrow-right"></i></a>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-4 ex-col" data-name="ABB India Ltd." data-industry="Manufacturing" data-event="manufacturing|energy" data-city="Greater Noida|New Delhi" data-order="2">
+              <article class="ex-card">
+                <div class="ex-top">
+                  <!-- Official logo milne par span ki jagah: <img src="images/logo-abb.png" alt="ABB India Ltd."> -->
+                  <div class="ex-logo"><span>ABB</span></div>
+                  <div class="ex-info">
+                    <h3>ABB India Ltd.</h3>
+                    <p>Industrial Automation, Robotics</p>
+                    <p><i class="bi bi-calendar3"></i> Booth: H5 - C310</p>
+                  </div>
+                  <div class="ex-thumb">
+                    <img src="https://images.unsplash.com/photo-1786539861520-6e91dc64a958?auto=format&amp;fit=crop&amp;w=1200&amp;h=600&amp;q=70" data-fallback="images/exh-abb.svg" onerror="this.onerror=null;this.src=this.dataset.fallback" alt="">
+                    <button type="button" class="fav" aria-label="Save exhibitor" aria-pressed="false"><i class="bi bi-heart"></i></button>
+                  </div>
+                </div>
+                <div class="tags"><span>Robotics</span><span>Process Automation</span><span>Energy</span></div>
+                <a href="contact.html?topic=Exhibitor&amp;company=ABB+India+Ltd." class="btn btn-blue">Connect <i class="bi bi-arrow-right"></i></a>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-4 ex-col" data-name="Tata Technologies" data-industry="Manufacturing|Technology" data-event="manufacturing|tech" data-city="Bengaluru|Greater Noida" data-order="3">
+              <article class="ex-card">
+                <div class="ex-top">
+                  <!-- Official logo milne par span ki jagah: <img src="images/logo-tata.png" alt="Tata Technologies"> -->
+                  <div class="ex-logo"><span>Tata Technologies</span></div>
+                  <div class="ex-info">
+                    <h3>Tata Technologies</h3>
+                    <p>Engineering, Manufacturing</p>
+                    <p><i class="bi bi-calendar3"></i> Booth: H4 - D112</p>
+                  </div>
+                  <div class="ex-thumb">
+                    <img src="https://images.unsplash.com/photo-1531973576160-7125cd663d86?auto=format&amp;fit=crop&amp;w=1200&amp;h=600&amp;q=70" data-fallback="images/exh-tata.svg" onerror="this.onerror=null;this.src=this.dataset.fallback" alt="">
+                    <button type="button" class="fav" aria-label="Save exhibitor" aria-pressed="false"><i class="bi bi-heart"></i></button>
+                  </div>
+                </div>
+                <div class="tags"><span>Product Engineering</span><span>PLM</span><span>Smart Factory</span></div>
+                <a href="contact.html?topic=Exhibitor&amp;company=Tata+Technologies" class="btn btn-blue">Connect <i class="bi bi-arrow-right"></i></a>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-4 ex-col" data-name="Mitsubishi Electric India" data-industry="Manufacturing" data-event="manufacturing" data-city="Greater Noida" data-order="4">
+              <article class="ex-card">
+                <div class="ex-top">
+                  <!-- Official logo milne par span ki jagah: <img src="images/logo-mitsubishi.png" alt="Mitsubishi Electric India"> -->
+                  <div class="ex-logo"><span>Mitsubishi Electric</span></div>
+                  <div class="ex-info">
+                    <h3>Mitsubishi Electric India</h3>
+                    <p>Industrial Systems, Automation</p>
+                    <p><i class="bi bi-calendar3"></i> Booth: H3 - B218</p>
+                  </div>
+                  <div class="ex-thumb">
+                    <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&amp;fit=crop&amp;w=1200&amp;h=600&amp;q=70" data-fallback="images/exh-mitsubishi.svg" onerror="this.onerror=null;this.src=this.dataset.fallback" alt="">
+                    <button type="button" class="fav" aria-label="Save exhibitor" aria-pressed="false"><i class="bi bi-heart"></i></button>
+                  </div>
+                </div>
+                <div class="tags"><span>Drives &amp; Motors</span><span>Factory Automation</span></div>
+                <a href="contact.html?topic=Exhibitor&amp;company=Mitsubishi+Electric+India" class="btn btn-blue">Connect <i class="bi bi-arrow-right"></i></a>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-4 ex-col" data-name="Omron Automation India" data-industry="Manufacturing" data-event="manufacturing" data-city="Greater Noida" data-order="5">
+              <article class="ex-card">
+                <div class="ex-top">
+                  <!-- Official logo milne par span ki jagah: <img src="images/logo-omron.png" alt="Omron Automation India"> -->
+                  <div class="ex-logo"><span>Omron</span></div>
+                  <div class="ex-info">
+                    <h3>Omron Automation India</h3>
+                    <p>Industrial Automation, Sensing</p>
+                    <p><i class="bi bi-calendar3"></i> Booth: H4 - C104</p>
+                  </div>
+                  <div class="ex-thumb">
+                    <img src="https://images.unsplash.com/photo-1655393001768-d946c97d6fd1?auto=format&amp;fit=crop&amp;w=1200&amp;h=600&amp;q=70" data-fallback="images/exh-omron.svg" onerror="this.onerror=null;this.src=this.dataset.fallback" alt="">
+                    <button type="button" class="fav" aria-label="Save exhibitor" aria-pressed="false"><i class="bi bi-heart"></i></button>
+                  </div>
+                </div>
+                <div class="tags"><span>Sensors</span><span>Control Systems</span><span>Safety</span></div>
+                <a href="contact.html?topic=Exhibitor&amp;company=Omron+Automation+India" class="btn btn-blue">Connect <i class="bi bi-arrow-right"></i></a>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-4 ex-col" data-name="Schneider Electric India" data-industry="Manufacturing|Technology" data-event="energy" data-city="New Delhi" data-order="6">
+              <article class="ex-card">
+                <div class="ex-top">
+                  <!-- Official logo milne par span ki jagah: <img src="images/logo-schneider.png" alt="Schneider Electric India"> -->
+                  <div class="ex-logo"><span>Schneider Electric</span></div>
+                  <div class="ex-info">
+                    <h3>Schneider Electric India</h3>
+                    <p>Energy Management, Automation</p>
+                    <p><i class="bi bi-calendar3"></i> Booth: H5 - A306</p>
+                  </div>
+                  <div class="ex-thumb">
+                    <img src="https://images.unsplash.com/photo-1782330136476-1e0bd3c91399?auto=format&amp;fit=crop&amp;w=1200&amp;h=600&amp;q=70" data-fallback="images/exh-schneider.svg" onerror="this.onerror=null;this.src=this.dataset.fallback" alt="">
+                    <button type="button" class="fav" aria-label="Save exhibitor" aria-pressed="false"><i class="bi bi-heart"></i></button>
+                  </div>
+                </div>
+                <div class="tags"><span>Energy Efficiency</span><span>Power Distribution</span><span>IoT</span></div>
+                <a href="contact.html?topic=Exhibitor&amp;company=Schneider+Electric+India" class="btn btn-blue">Connect <i class="bi bi-arrow-right"></i></a>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-4 ex-col" data-name="FANUC India Pvt. Ltd." data-industry="Manufacturing|Technology" data-event="manufacturing|auto" data-city="Bengaluru|Greater Noida" data-order="7">
+              <article class="ex-card">
+                <div class="ex-top">
+                  <!-- Official logo milne par span ki jagah: <img src="images/logo-fanuc.png" alt="FANUC India Pvt. Ltd."> -->
+                  <div class="ex-logo"><span>FANUC</span></div>
+                  <div class="ex-info">
+                    <h3>FANUC India Pvt. Ltd.</h3>
+                    <p>Robotics, Factory Automation</p>
+                    <p><i class="bi bi-calendar3"></i> Booth: H4 - B309</p>
+                  </div>
+                  <div class="ex-thumb">
+                    <img src="https://images.unsplash.com/photo-1647427060118-4911c9821b82?auto=format&amp;fit=crop&amp;w=1200&amp;h=600&amp;q=70" data-fallback="images/exh-fanuc.svg" onerror="this.onerror=null;this.src=this.dataset.fallback" alt="">
+                    <button type="button" class="fav" aria-label="Save exhibitor" aria-pressed="false"><i class="bi bi-heart"></i></button>
+                  </div>
+                </div>
+                <div class="tags"><span>Industrial Robots</span><span>CNC Solutions</span><span>Automation</span></div>
+                <a href="contact.html?topic=Exhibitor&amp;company=FANUC+India+Pvt.+Ltd." class="btn btn-blue">Connect <i class="bi bi-arrow-right"></i></a>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-4 ex-col" data-name="Honeywell Automation India" data-industry="Manufacturing|Technology" data-event="tech" data-city="Bengaluru" data-order="8">
+              <article class="ex-card">
+                <div class="ex-top">
+                  <!-- Official logo milne par span ki jagah: <img src="images/logo-honeywell.png" alt="Honeywell Automation India"> -->
+                  <div class="ex-logo"><span>Honeywell</span></div>
+                  <div class="ex-info">
+                    <h3>Honeywell Automation India</h3>
+                    <p>Industrial Automation, Safety</p>
+                    <p><i class="bi bi-calendar3"></i> Booth: H3 - D401</p>
+                  </div>
+                  <div class="ex-thumb">
+                    <img src="https://images.unsplash.com/photo-1765256931300-ceeaed648d21?auto=format&amp;fit=crop&amp;w=1200&amp;h=600&amp;q=70" data-fallback="images/exh-honeywell.svg" onerror="this.onerror=null;this.src=this.dataset.fallback" alt="">
+                    <button type="button" class="fav" aria-label="Save exhibitor" aria-pressed="false"><i class="bi bi-heart"></i></button>
+                  </div>
+                </div>
+                <div class="tags"><span>Process Control</span><span>Safety Solutions</span><span>IoT</span></div>
+                <a href="contact.html?topic=Exhibitor&amp;company=Honeywell+Automation+India" class="btn btn-blue">Connect <i class="bi bi-arrow-right"></i></a>
+              </article>
+            </div>
+          </div>
+          <p id="noResult" class="text-center text-secondary my-5 d-none">Koi exhibitor nahi mila. Filters badal kar dekhein.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-lg-3">
+          <img src="images/logo-footer.png" alt="XpoSetu" class="footer-logo">
+          <p>Your trusted platform to discover events, connect with businesses and create meaningful opportunities.</p>
+        </div>
+        <div class="col-12 col-lg-9">
+          <div class="row g-4">
+          <div class="col-6 col-md-4 col-lg">
+            <h6>Explore</h6>
+            <ul><li><a href="exhibitions.html">Events</a></li><li><a href="industries.html">Industries</a></li><li><a href="venues.html">Venues</a></li></ul>
+          </div>
+          <div class="col-6 col-md-4 col-lg">
+            <h6>For Exhibitors</h6>
+            <ul><li><a href="list-company.html">List Your Company</a></li><li><a href="exhibitor-benefits.html">Exhibitor Benefits</a></li><li><a href="success-stories.html">Success Stories</a></li></ul>
+          </div>
+          <div class="col-6 col-md-4 col-lg">
+            <h6>For Organisers</h6>
+            <ul><li><a href="list-event.html">List Your Event</a></li><li><a href="event-promotion.html">Event Promotion</a></li><li><a href="organiser-support.html">Organiser Support</a></li></ul>
+          </div>
+          <div class="col-6 col-md-4 col-lg">
+            <h6>For Visitors</h6>
+            <ul><li><a href="find-events.html">Find Events</a></li><li><a href="register-attend.html">Register &amp; Attend</a></li><li><a href="plan-visit.html">Plan Your Visit</a></li></ul>
+          </div>
+          <div class="col-6 col-md-4 col-lg">
+            <h6>Resources</h6>
+            <ul><li><a href="blogs.html">Blogs &amp; Insights</a></li><li><a href="industry-reports.html">Industry Reports</a></li><li><a href="event-guides.html">Event Guides</a></li></ul>
+          </div>
+          <div class="col-6 col-md-4 col-lg">
+            <h6>About Us</h6>
+            <ul><li><a href="our-story.html">Our Story</a></li><li><a href="team.html">Meet the Team</a></li><li><a href="contact.html">Contact Us</a></li></ul>
+          </div>
+          <div class="col-12 col-lg-auto">
+            <h6>Stay Connected</h6>
+            <div class="social"><a href="#" data-soon aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a><a href="#" data-soon aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="#" data-soon aria-label="YouTube"><i class="bi bi-youtube"></i></a><a href="#" data-soon aria-label="Facebook"><i class="bi bi-facebook"></i></a><a href="#" data-soon aria-label="X"><i class="bi bi-twitter-x"></i></a></div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container legal-bar"><span>© 2026 XPOसेतु. Proudly made in India.</span><span><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></span></div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="data/content.js"></script>
+  <script src="js/site-content.js"></script>
+  <script src="js/exhibitors.js"></script>
+  <script src="js/polish.js"></script>
+</body>
+</html>
